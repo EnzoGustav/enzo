@@ -1,0 +1,110 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header {}
+
+#linha1 {
+    display: flex;
+    width: 100%;
+    height: 20vh;
+    background-color: blue;
+    gap: 2%;
+    align-items: center;
+}
+
+#linha1 .retangulo1 {
+
+    width: 60%;
+    height: 80%;
+    background-color: red;
+    border: 2px solid black;
+    margin: 3px;
+}
+
+#linha1 .retangulo2 {
+
+    width: 40%;
+    height: 80%;
+    background-color: red;
+    border: 2px solid black
+}
+
+body {
+    background-color: aliceblue
+}
+
+#linha2 {
+    width: 100%;
+    height: 60vh;
+    background-color: green;
+    display: flex;
+    align-items: center;
+}
+
+#linha2 .retangulo3 {
+    width: 10%;
+    height: 100%;
+    background-color: aquamarine;
+    border: 2px solid black;
+    flex-direction: column-reverse;
+    display: flex;
+    gap: 1%;
+    align-items: center;
+}
+
+#linha2 .retangulo3 .tijolo1 {
+    width: 85%;
+    height: 10%;
+    background-color: brown;
+    border: 2px solid black;
+    margin-bottom: 1%;
+}
+
+#linha2 .retangulo3 .tijolo2 {
+    width: 85%;
+    height: 10%;
+    background-color: brown;
+    border: 2px solid black;
+    margin-bottom: 1%;
+}
+
+#linha2 .retangulo4 {
+    width: 85%; 
+    height: 100%;
+    background-color: aquamarine;
+    align-items: center;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    
+}
+
+#linha2 .retangulo4 .quadrado1 {
+    height: 40%;
+    width: 40%;
+    background-color: yellow;
+}
+
+#linha2 .retangulo4 .quadrado2 {
+    height: 40%;
+    width: 40%;
+    background-color: yellow;
+}
+
+#linha2 .retangulo4 .quadrado3 {
+    height: 40%;
+    width: 40%;
+    background-color: yellow;
+}
+
+#linha2 .retangulo4 .quadrado4 {
+    height: 40%;
+    width: 40%;
+    background-color: yellow;
+}
+
+footer {}
+
